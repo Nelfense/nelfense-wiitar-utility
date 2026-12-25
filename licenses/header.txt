@@ -1,0 +1,39 @@
+NELFENSE WIITAR UTILITY - THIRD-PARTY LICENSES AND CREDITS
+
+Not affiliated with, endorsed by or sponsored by Nintendo. Wii, Mario, Luigi,
+Toad and The Legend of Zelda are trademarks of Nintendo.
+
+NWU.exe contains the third-party material listed below. Each item stays under
+its own license.
+
+==============================================================================
+Photos of the remotes (Wikimedia Commons)
+==============================================================================
+
+All photos were cropped, straightened and had their backgrounds removed.
+
+White remote
+  "WiiMote.png" by Oh-moo (Japanese Wikipedia), modified by Gunnar.offel
+  https://commons.wikimedia.org/wiki/File:WiiMote.png
+  License: CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
+  The edited version in this app is also available under CC BY-SA 3.0.
+
+Mario and Luigi remotes
+  "Mario, Luigi Wii controller.jpg" by othree
+  https://commons.wikimedia.org/wiki/File:Mario,_Luigi_Wii_controller.jpg
+  License: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+
+Toad remote
+  "5 Wii Remotes.jpg" by Toad40
+  https://commons.wikimedia.org/wiki/File:5_Wii_Remotes.jpg
+  License: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+
+Black remote (also recolored to make the blue, pink and red ones)
+  "Dsc6965121320 00RAW crop corr 03.png" by PantheraLeo1359531
+  https://commons.wikimedia.org/wiki/File:Dsc6965121320_00RAW_crop_corr_03.png
+  License: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+
+Zelda gold remote
+  "Skyward Sword Wiimote.JPG" by Philip Terry Graham
+  https://commons.wikimedia.org/wiki/File:Skyward_Sword_Wiimote.JPG
+  License: CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/

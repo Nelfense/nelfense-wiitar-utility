@@ -1,0 +1,4 @@
+target/
+dist/
+/NWU.exe
+__pycache__/
